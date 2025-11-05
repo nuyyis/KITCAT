@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "kitcat",
+    "slug": "kitcat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/catsplash.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/catsplash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/catsplash.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/catsplash.png"
+    }
+  }
+}
